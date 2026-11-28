@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Terms &amp; Conditions - Rokad Hisab</title>
+<script>document.documentElement.classList.add('js');</script>
 <style>
 :root { color-scheme: light dark; }
 body { font-family: system-ui, sans-serif; margin: 0; padding: 24px; line-height: 1.6; max-width: 720px; margin-inline: auto; }
@@ -11,19 +12,35 @@ h1 { margin-bottom: 4px; }
 h2 { margin-top: 32px; }
 p.sub { margin-top: 0; opacity: 0.75; }
 a { color: inherit; }
+.switch { display: none; gap: 8px; margin-bottom: 16px; }
+.js .switch { display: flex; }
+.switch button { font: inherit; padding: 6px 18px; border: 1px solid currentColor; border-radius: 999px; background: transparent; color: inherit; cursor: pointer; }
+.switch button[aria-pressed="true"] { background: CanvasText; color: Canvas; }
+.js [data-l="hi"] { display: none; }
+.js.hi [data-l="en"] { display: none; }
+.js.hi [data-l="hi"] { display: block; }
 </style>
 </head>
 <body>
+<div class="switch" role="group" aria-label="Language">
+<button type="button" id="btn-en" aria-pressed="true">English</button>
+<button type="button" id="btn-hi" aria-pressed="false" lang="hi">हिंदी</button>
+</div>
+
+<section data-l="en" lang="en">
 <h1>Terms &amp; Conditions for Rokad Hisab</h1>
-<p class="sub">Effective Date: 14 November 2026 (first published 17 July 2026)</p>
+<p class="sub">Effective Date: 28 November 2026 (first published 17 July 2026)</p>
 
 <p>These Terms &amp; Conditions govern your use of Rokad Hisab ("the App"). By downloading, installing, or using the App, you agree to these Terms &amp; Conditions.</p>
+
+<h2>Language</h2>
+<p>These Terms &amp; Conditions are available in English and Hindi. Use the language switch at the top of this page to change the language.</p>
 
 <h2>Purpose of the App</h2>
 <p>Rokad Hisab is a personal finance management application designed to help users manage daily expenses, income, borrow/lend records, travel expenses, reminders, and other financial records. The App is intended for personal use only and does not provide financial, legal, tax, or accounting advice.</p>
 
 <h2>Eligibility</h2>
-<p>You must be at least 13 years old to use this App.</p>
+<p>You must be at least 18 years old to use this App. The App is not intended for children below 18 years of age, as explained in the <a href="privacy.html">Privacy Policy</a>.</p>
 
 <h2>User Responsibility</h2>
 <p>You are solely responsible for:</p>
@@ -68,7 +85,7 @@ a { color: inherit; }
 <p>The App may receive updates, improvements, bug fixes, and new features from time to time. Some updates may modify existing functionality to improve performance, security, or user experience.</p>
 
 <h2>Privacy</h2>
-<p>Your privacy is important to us. Please refer to the <a href="privacy.html">Privacy Policy</a> to understand how your information is handled.</p>
+<p>Your privacy is important to us. Please refer to the <a href="privacy.html">Privacy Policy</a> to understand how your information is handled, how to reach our Grievance Officer, and how to complain to the Data Protection Board of India.</p>
 
 <h2>Termination</h2>
 <p>You may stop using the App and uninstall it at any time. Removing the App may permanently delete locally stored data unless you have created a backup.</p>
@@ -80,5 +97,99 @@ a { color: inherit; }
 <p>If you have any questions regarding these Terms &amp; Conditions, please contact us at:<br>Developer: Patel Studios<br>Email: <a href="mailto:rokadhisab@gmail.com">rokadhisab@gmail.com</a></p>
 
 <p><a href="index.html">Back to Rokad Hisab</a></p>
+</section>
+
+<section data-l="hi" lang="hi">
+<h1>Rokad Hisab के नियम और शर्तें</h1>
+<p class="sub">प्रभावी तिथि: 28 नवंबर 2026 (पहली बार प्रकाशित: 17 जुलाई 2026)</p>
+
+<p>ये नियम और शर्तें Rokad Hisab ("ऐप") के आपके उपयोग पर लागू होती हैं। ऐप को डाउनलोड, इंस्टॉल या उपयोग करके आप इन नियमों और शर्तों से सहमत होते हैं।</p>
+
+<h2>भाषा</h2>
+<p>ये नियम और शर्तें अंग्रेज़ी और हिंदी में उपलब्ध हैं। भाषा बदलने के लिए इस पेज के ऊपर दिए गए स्विच का उपयोग करें।</p>
+
+<h2>ऐप का उद्देश्य</h2>
+<p>Rokad Hisab एक व्यक्तिगत वित्त प्रबंधन ऐप है, जो उपयोगकर्ताओं को रोज़ के खर्च, आय, उधार/देन-लेन के रिकॉर्ड, यात्रा खर्च, रिमाइंडर और अन्य वित्तीय रिकॉर्ड संभालने में मदद करता है। ऐप केवल व्यक्तिगत उपयोग के लिए है और यह वित्तीय, कानूनी, कर या लेखा संबंधी सलाह नहीं देता।</p>
+
+<h2>पात्रता</h2>
+<p>इस ऐप का उपयोग करने के लिए आपकी आयु कम से कम 18 वर्ष होनी चाहिए। <a href="privacy.html">गोपनीयता नीति</a> में बताए अनुसार, ऐप 18 वर्ष से कम आयु के बच्चों के लिए नहीं है।</p>
+
+<h2>उपयोगकर्ता की ज़िम्मेदारी</h2>
+<p>आप पूरी तरह इनके लिए ज़िम्मेदार हैं:</p>
+<ul>
+<li>आपके द्वारा दर्ज की गई जानकारी की सटीकता</li>
+<li>अपने डिवाइस को सुरक्षित रखना</li>
+<li>यदि आप Google से साइन अप करते हैं, तो अपने Google खाते को सुरक्षित रखना</li>
+<li>अपने डेटा के नियमित बैकअप बनाना और रखना</li>
+<li>अपनी बैकअप फ़ाइलों को अनधिकृत पहुँच से बचाना</li>
+<li>अपना बैकअप पासफ़्रेज़ याद रखना। Google Drive बैकअप के लिए यह हमेशा ज़रूरी है।</li>
+</ul>
+<p>आपके वित्तीय रिकॉर्ड आपके डिवाइस पर और, यदि आप Google Drive बैकअप चालू करते हैं, तो आपके अपने Google Drive में रखे जाते हैं। डेवलपर खोया या हटाया गया डेटा वापस नहीं ला सकता, और बैकअप पासफ़्रेज़ रीसेट या रिकवर नहीं कर सकता।</p>
+
+<h2>डेटा संग्रहण</h2>
+<p>Rokad Hisab में दर्ज सभी वित्तीय रिकॉर्ड आपके डिवाइस पर ही संग्रहीत होते हैं। डेवलपर कोई सर्वर नहीं चलाता और उसे आपके वित्तीय रिकॉर्ड नहीं मिलते।</p>
+<p>यदि आप Google से साइन अप करते हैं, तो आपके खाते की जानकारी (नाम, ईमेल पता और यूज़र ID) <a href="privacy.html">गोपनीयता नीति</a> में बताए अनुसार ऐप के Firebase प्रोजेक्ट में संग्रहीत होती है।</p>
+<p>यदि आप Google Drive बैकअप चालू करते हैं, तो आपके डेटा का एन्क्रिप्टेड बैकअप आपके अपने Google Drive के निजी ऐप फ़ोल्डर में रखा जाता है। डेवलपर उस तक नहीं पहुँच सकता।</p>
+
+<h2>आपका खाता</h2>
+<p>खाता बनाना वैकल्पिक है। आप बिना खाते के भी ऐप का पूरा उपयोग कर सकते हैं। यदि आप Google से साइन अप करते हैं, तो आप किसी भी समय लॉग आउट कर सकते हैं, और लॉग आउट करने से आपके डिवाइस के रिकॉर्ड नहीं हटते। आप ऐप में More, फिर My Profile, फिर Delete account से अपना खाता हटा सकते हैं। खाता हटाने से आपके Google Drive में मौजूद Rokad Hisab के बैकअप भी हट जाते हैं और इसे वापस नहीं किया जा सकता। आप ईमेल से भी खाता हटाने का अनुरोध कर सकते हैं, जैसा <a href="delete-data.html">खाता और डेटा हटाने के पेज</a> पर बताया गया है।</p>
+
+<h2>बैकअप और रिस्टोर</h2>
+<p>ऐप आपको लोकल बैकअप फ़ाइलें बनाने और रिस्टोर करने देता है, और यदि आप Google से साइन अप करते हैं, तो अपने Google Drive में बैकअप लेने और वहाँ से रिस्टोर करने देता है।</p>
+<p>बैकअप को सुरक्षित रखना आपकी ज़िम्मेदारी है। खराब, हटाए गए, असंगत या करप्ट बैकअप, भूले हुए पासफ़्रेज़, या असफल अथवा न बने बैकअप से होने वाले किसी भी नुकसान के लिए डेवलपर ज़िम्मेदार नहीं है।</p>
+
+<h2>Google सेवाएँ</h2>
+<p>Google साइन-इन, Firebase Authentication और Google Drive बैकअप वैकल्पिक हैं और Google द्वारा प्रदान किए जाते हैं। इनका उपयोग Google की शर्तों के अधीन भी है। Google सेवाओं में रुकावट, सीमाओं या बदलावों के लिए, या आपके Google Drive का स्टोरेज भर जाने के लिए डेवलपर ज़िम्मेदार नहीं है।</p>
+
+<h2>दायित्व की सीमा</h2>
+<p>Rokad Hisab का डेवलपर इनके लिए उत्तरदायी नहीं होगा:</p>
+<ul>
+<li>डेटा का नुकसान</li>
+<li>डिवाइस का खराब होना</li>
+<li>गलती से डेटा हट जाना</li>
+<li>उपयोगकर्ता द्वारा गलत डेटा दर्ज करना</li>
+<li>बैकअप न रखना</li>
+<li>ऐप के उपयोग से होने वाला कोई भी प्रत्यक्ष या अप्रत्यक्ष नुकसान</li>
+</ul>
+<p>ऐप का उपयोग पूरी तरह आपके अपने जोखिम पर है।</p>
+
+<h2>ऐप अपडेट</h2>
+<p>ऐप को समय-समय पर अपडेट, सुधार, बग फ़िक्स और नई सुविधाएँ मिल सकती हैं। कुछ अपडेट प्रदर्शन, सुरक्षा या उपयोगकर्ता अनुभव सुधारने के लिए मौजूदा सुविधाओं में बदलाव कर सकते हैं।</p>
+
+<h2>गोपनीयता</h2>
+<p>आपकी गोपनीयता हमारे लिए महत्वपूर्ण है। आपकी जानकारी कैसे संभाली जाती है, हमारे शिकायत निवारण अधिकारी से कैसे संपर्क करें, और भारतीय डेटा संरक्षण बोर्ड में शिकायत कैसे करें, यह जानने के लिए कृपया <a href="privacy.html">गोपनीयता नीति</a> देखें।</p>
+
+<h2>समाप्ति</h2>
+<p>आप किसी भी समय ऐप का उपयोग बंद करके उसे अनइंस्टॉल कर सकते हैं। ऐप हटाने पर, यदि आपने बैकअप नहीं बनाया है, तो डिवाइस पर रखा डेटा हमेशा के लिए हट सकता है।</p>
+
+<h2>इन शर्तों में बदलाव</h2>
+<p>ये नियम और शर्तें समय-समय पर अपडेट की जा सकती हैं। नवीनतम संस्करण हमेशा ऐप के अंदर और इस पेज पर उपलब्ध रहेगा। बदलावों के बाद भी ऐप का उपयोग जारी रखने का मतलब है कि आप अपडेट किए गए नियमों और शर्तों को स्वीकार करते हैं।</p>
+
+<h2>हमसे संपर्क करें</h2>
+<p>यदि इन नियमों और शर्तों के बारे में आपका कोई प्रश्न है, तो कृपया यहाँ संपर्क करें:<br>डेवलपर: Patel Studios<br>ईमेल: <a href="mailto:rokadhisab@gmail.com">rokadhisab@gmail.com</a></p>
+
+<p><a href="index.html">Rokad Hisab पर वापस जाएँ</a></p>
+</section>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var btnEn = document.getElementById('btn-en');
+  var btnHi = document.getElementById('btn-hi');
+  function setLang(lang) {
+    root.classList.toggle('hi', lang === 'hi');
+    root.lang = lang;
+    btnEn.setAttribute('aria-pressed', lang === 'en' ? 'true' : 'false');
+    btnHi.setAttribute('aria-pressed', lang === 'hi' ? 'true' : 'false');
+  }
+  var param = new URLSearchParams(window.location.search).get('lang');
+  var initial = (param === 'hi' || param === 'en')
+    ? param
+    : ((navigator.language || '').toLowerCase().indexOf('hi') === 0 ? 'hi' : 'en');
+  setLang(initial);
+  btnEn.addEventListener('click', function () { setLang('en'); });
+  btnHi.addEventListener('click', function () { setLang('hi'); });
+})();
+</script>
 </body>
 </html>
