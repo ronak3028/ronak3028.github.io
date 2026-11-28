@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy - Rokad Hisab</title>
+<script>document.documentElement.classList.add('js');</script>
 <style>
 :root { color-scheme: light dark; }
 body { font-family: system-ui, sans-serif; margin: 0; padding: 24px; line-height: 1.6; max-width: 720px; margin-inline: auto; }
@@ -11,13 +12,29 @@ h1 { margin-bottom: 4px; }
 h2 { margin-top: 32px; }
 p.sub { margin-top: 0; opacity: 0.75; }
 a { color: inherit; }
+.switch { display: none; gap: 8px; margin-bottom: 16px; }
+.js .switch { display: flex; }
+.switch button { font: inherit; padding: 6px 18px; border: 1px solid currentColor; border-radius: 999px; background: transparent; color: inherit; cursor: pointer; }
+.switch button[aria-pressed="true"] { background: CanvasText; color: Canvas; }
+.js [data-l="hi"] { display: none; }
+.js.hi [data-l="en"] { display: none; }
+.js.hi [data-l="hi"] { display: block; }
 </style>
 </head>
 <body>
+<div class="switch" role="group" aria-label="Language">
+<button type="button" id="btn-en" aria-pressed="true">English</button>
+<button type="button" id="btn-hi" aria-pressed="false" lang="hi">हिंदी</button>
+</div>
+
+<section data-l="en" lang="en">
 <h1>Privacy Policy for Rokad Hisab</h1>
-<p class="sub">Effective Date: 14 November 2026 (first published 17 July 2026)</p>
+<p class="sub">Effective Date: 28 November 2026 (first published 17 July 2026)</p>
 
 <p>Rokad Hisab ("the App") by Patel Studios is committed to protecting your privacy. This Privacy Policy explains how the App stores, uses, and protects your information.</p>
+
+<h2>Language</h2>
+<p>This Privacy Policy is available in English and Hindi. Use the language switch at the top of this page to change the language.</p>
 
 <h2>Information Stored on Your Device</h2>
 <p>The App lets you enter and store the following information locally on your device:</p>
@@ -94,7 +111,7 @@ a { color: inherit; }
 <p>Reasonable measures are taken to protect your information. However, no method of electronic storage or transmission is completely secure.</p>
 
 <h2>Children's Privacy</h2>
-<p>Rokad Hisab is not intended for children under the age of 13.</p>
+<p>Rokad Hisab is intended only for people who are 18 years of age or older. Under the Digital Personal Data Protection Act, 2023 of India, a person below 18 years is a child. We do not knowingly collect or process the personal data of children. If you believe that a child has created an account or entered personal data in the App, please write to us at <a href="mailto:rokadhisab@gmail.com">rokadhisab@gmail.com</a> and we will delete that data within 30 days.</p>
 
 <h2>Changes to This Privacy Policy</h2>
 <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with the updated Effective Date.</p>
@@ -102,6 +119,135 @@ a { color: inherit; }
 <h2>Contact Us</h2>
 <p>If you have any questions about this Privacy Policy, please contact:<br>Developer: Patel Studios<br>Email: <a href="mailto:rokadhisab@gmail.com">rokadhisab@gmail.com</a></p>
 
+<h2>Grievance Officer</h2>
+<p>For any complaint or question about how your personal data is handled, contact:<br>Designation: Grievance Officer / Data Protection Inquiries<br>Entity: Patel Studios<br>Email: <a href="mailto:rokadhisab@gmail.com">rokadhisab@gmail.com</a><br>Resolution timeline: We will resolve your complaint within 90 days of receiving it.</p>
+
+<h2>Data Protection Board of India</h2>
+<p>If your complaint is not resolved within 90 days, or you are not satisfied with our response, you have the right to make a complaint to the Data Protection Board of India under the Digital Personal Data Protection Act, 2023. Please contact us first, because the Act expects you to use our grievance process before approaching the Board.</p>
+
 <p><a href="index.html">Back to Rokad Hisab</a></p>
+</section>
+
+<section data-l="hi" lang="hi">
+<h1>Rokad Hisab की गोपनीयता नीति</h1>
+<p class="sub">प्रभावी तिथि: 28 नवंबर 2026 (पहली बार प्रकाशित: 17 जुलाई 2026)</p>
+
+<p>Patel Studios द्वारा बनाया गया Rokad Hisab ("ऐप") आपकी गोपनीयता की रक्षा के लिए प्रतिबद्ध है। यह गोपनीयता नीति बताती है कि ऐप आपकी जानकारी को कैसे संग्रहीत करता है, उपयोग करता है और सुरक्षित रखता है।</p>
+
+<h2>भाषा</h2>
+<p>यह गोपनीयता नीति अंग्रेज़ी और हिंदी में उपलब्ध है। भाषा बदलने के लिए इस पेज के ऊपर दिए गए स्विच का उपयोग करें।</p>
+
+<h2>आपके डिवाइस पर संग्रहीत जानकारी</h2>
+<p>ऐप आपको नीचे दी गई जानकारी अपने डिवाइस पर ही दर्ज और संग्रहीत करने देता है:</p>
+<ul>
+<li>आपका नाम, मोबाइल नंबर, ईमेल पता और लिंग (वैकल्पिक प्रोफ़ाइल विवरण)</li>
+<li>आपके द्वारा दर्ज किए गए वित्तीय रिकॉर्ड</li>
+<li>खर्च और आय का डेटा</li>
+<li>उधार/देन-लेन (उधार) के रिकॉर्ड</li>
+<li>यात्रा खर्च</li>
+<li>आपके द्वारा बनाई गई श्रेणियाँ</li>
+<li>रिमाइंडर की जानकारी</li>
+<li>आपके द्वारा बनाई गई बैकअप फ़ाइलें</li>
+</ul>
+
+<h2>हम आपकी जानकारी का उपयोग कैसे करते हैं</h2>
+<p>आपके द्वारा दर्ज की गई जानकारी का उपयोग केवल इन कामों के लिए किया जाता है:</p>
+<ul>
+<li>ऐप की सुविधाएँ उपलब्ध कराने के लिए</li>
+<li>आपके वित्तीय रिकॉर्ड सहेजने और व्यवस्थित करने के लिए</li>
+<li>आपके द्वारा बनाए गए बैकअप को रिस्टोर करने के लिए</li>
+<li>ऐप के अंदर रिपोर्ट और विश्लेषण दिखाने के लिए</li>
+</ul>
+<p>आपके वित्तीय रिकॉर्ड आपके डिवाइस पर ही रहते हैं। हम अपना कोई सर्वर नहीं चलाते और डेवलपर को आपके वित्तीय रिकॉर्ड नहीं मिलते। यदि आप Google साइन-इन से खाता बनाते हैं, तो आपके खाते की जानकारी नीचे बताए अनुसार संभाली जाती है।</p>
+
+<h2>वैकल्पिक Google साइन-इन खाता</h2>
+<p>ऐप का उपयोग करने के लिए खाता बनाना या लॉगिन करना ज़रूरी नहीं है। Google Drive बैकअप के लिए आप Google से साइन अप करना चुन सकते हैं। आपका खाता बनाने और संभालने के लिए ऐप Google Sign-In और Firebase Authentication (Google की एक सेवा) का उपयोग करता है।</p>
+<p>यदि आप साइन अप करते हैं, तो नीचे दी गई जानकारी ऐप के Firebase प्रोजेक्ट में एकत्र और संग्रहीत की जाती है:</p>
+<ul>
+<li>आपके Google खाते का नाम</li>
+<li>आपके Google खाते का ईमेल पता</li>
+<li>Firebase द्वारा आपके खाते के लिए बनाया गया यूज़र ID</li>
+</ul>
+<p>साइन इन करने पर Firebase को कुछ तकनीकी जानकारी भी अपने आप मिलती है, जैसे आपका IP पता, यूज़र एजेंट की जानकारी और ऐप पहचानकर्ता। इसका विवरण <a href="https://firebase.google.com/support/privacy">Firebase की गोपनीयता जानकारी</a> में है।</p>
+<p>हम इस जानकारी का उपयोग केवल आपका खाता बनाने, आपको साइन इन कराने, Google Drive बैकअप जोड़ने और आपके खाता हटाने के अनुरोध संभालने के लिए करते हैं। आपका नाम और ईमेल ऐप में आपकी प्रोफ़ाइल दिखाने के लिए आपके डिवाइस पर भी सहेजा जाता है। हम इस जानकारी का उपयोग विज्ञापन के लिए नहीं करते, इसे बेचते नहीं हैं, और इन सेवाओं के प्रदाता Google के अलावा किसी और के साथ साझा नहीं करते।</p>
+<p>आपके खाते की जानकारी तब तक रखी जाती है जब तक आप अपना खाता नहीं हटाते। आप किसी भी समय ऐप से लॉग आउट कर सकते हैं। लॉग आउट करने से आपके डिवाइस पर रखे हिसाब के रिकॉर्ड नहीं हटते, और आप Google के बिना भी ऐप का उपयोग जारी रख सकते हैं।</p>
+
+<h2>Google Drive बैकअप (वैकल्पिक)</h2>
+<p>यदि आप Google Drive बैकअप चालू करते हैं, तो ऐप एक ही अनुमति माँगता है: आपके Google Drive में अपने निजी ऐप डेटा फ़ोल्डर तक पहुँच (<code>drive.appdata</code> स्कोप)। इस अनुमति से ऐप केवल वही फ़ाइलें देख सकता है जो Rokad Hisab ने खुद बनाई हैं। यह आपकी Drive की किसी और फ़ाइल को न देख सकता है और न बदल सकता है।</p>
+<ul>
+<li>बैकअप आपके अपने Google Drive में रखे जाते हैं। Patel Studios आपके Drive या आपके बैकअप तक नहीं पहुँच सकता।</li>
+<li>हर Drive बैकअप अपलोड होने से पहले आपके डिवाइस पर ही एन्क्रिप्ट किया जाता है, उस कुंजी से जो आपके चुने हुए पासफ़्रेज़ से बनती है। हम यह पासफ़्रेज़ रीसेट या रिकवर नहीं कर सकते। यदि आप इसे भूल जाते हैं, तो वे बैकअप खोले नहीं जा सकेंगे।</li>
+<li>ऐप का हर इंस्टॉलेशन आपके Drive ऐप फ़ोल्डर में एक बैकअप फ़ाइल रखता है। नया बैकअप उसी इंस्टॉलेशन के पिछले बैकअप की जगह ले लेता है।</li>
+<li>आप ऑटोमैटिक बैकअप चालू कर सकते हैं और चुन सकते हैं कि वह कितनी बार चले। उसे चलाने के लिए ऐप आपका बैकअप पासफ़्रेज़ केवल आपके डिवाइस के एन्क्रिप्टेड स्टोरेज में सहेजता है। ऑटोमैटिक बैकअप बंद करने या खाता हटाने पर यह हटा दिया जाता है।</li>
+<li>ऐप लॉक की सेटिंग (PIN और बायोमेट्रिक) बैकअप में शामिल नहीं होतीं।</li>
+</ul>
+<p>Google APIs से मिली जानकारी का ऐप का उपयोग और स्थानांतरण <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> का पालन करता है, जिसमें Limited Use की शर्तें भी शामिल हैं।</p>
+
+<h2>लोकल बैकअप</h2>
+<p>आप अपने डिवाइस पर भी बैकअप फ़ाइल बना सकते हैं। यह फ़ाइल आपके डिवाइस पर या आपकी चुनी हुई जगह पर सहेजी जाती है, और उसे साझा करना है या नहीं, यह आप तय करते हैं।</p>
+
+<h2>इंटरनेट का उपयोग</h2>
+<p>ऐप इंटरनेट का उपयोग केवल Google साइन-इन और खाता बनाने, Google Drive बैकअप और रिस्टोर, और Google Play के ज़रिए ऐप अपडेट जाँचने के लिए करता है। इनके बिना ऐप पूरी तरह ऑफ़लाइन चलता है।</p>
+
+<h2>ऐप की अनुमतियाँ</h2>
+<ul>
+<li><strong>इंटरनेट और नेटवर्क स्थिति:</strong> Google साइन-इन और Drive बैकअप के लिए।</li>
+<li><strong>नोटिफ़िकेशन:</strong> आपके रिमाइंडर दिखाने के लिए।</li>
+<li><strong>Receive boot completed:</strong> फ़ोन रीस्टार्ट होने के बाद आपके रिमाइंडर दोबारा लगाने के लिए।</li>
+</ul>
+<p>फ़ाइलों से बैकअप और रिस्टोर Android की अंतर्निहित फ़ाइल एक्सेस प्रणाली का उपयोग करते हैं, जिससे आप ऐप को डिवाइस के पूरे स्टोरेज की पहुँच दिए बिना फ़ाइलें चुन सकते हैं।</p>
+
+<h2>डेटा संग्रह और साझाकरण</h2>
+<p>ऐप में कोई विज्ञापन नहीं है और कोई एनालिटिक्स या ट्रैकिंग टूल नहीं है। हम आपकी व्यक्तिगत जानकारी किसी तीसरे पक्ष को न बेचते हैं, न किराये पर देते हैं और न साझा करते हैं। Google आपके साइन-इन और Drive बैकअप को इन सेवाओं के प्रदाता के रूप में <a href="https://policies.google.com/privacy">Google की गोपनीयता नीति</a> के तहत प्रोसेस करता है।</p>
+
+<h2>अपना खाता और डेटा हटाना</h2>
+<ul>
+<li><strong>ऐप में:</strong> More खोलें, फिर My Profile, फिर Delete account। इससे आपका खाता और आपके Google Drive में मौजूद Rokad Hisab के सभी बैकअप हट जाते हैं, और ऐप से आपकी बैकअप सेटिंग भी हट जाती हैं।</li>
+<li><strong>ईमेल से:</strong> यदि आप ऐप नहीं खोल सकते, तो <a href="mailto:rokadhisab@gmail.com">rokadhisab@gmail.com</a> पर हटाने का अनुरोध कर सकते हैं। हम आपका खाता 30 दिन के भीतर हटा देते हैं। Drive बैकअप खुद कैसे हटाएँ, इसके विवरण के लिए <a href="delete-data.html">खाता और डेटा हटाने का पेज</a> देखें।</li>
+<li>खाता हटाने पर भी आपके हिसाब के रिकॉर्ड आपके डिवाइस पर रहते हैं। उन्हें मिटाने के लिए फ़ोन की सेटिंग में ऐप का स्टोरेज साफ़ करें या ऐप अनइंस्टॉल करें।</li>
+<li>आप अपनी Google खाता सेटिंग में थर्ड-पार्टी एक्सेस के अंतर्गत ऐप की पहुँच हटा सकते हैं, और Google Drive सेटिंग में Manage apps के अंतर्गत ऐप का छिपा हुआ डेटा हटा सकते हैं।</li>
+</ul>
+
+<h2>सुरक्षा</h2>
+<p>आपकी जानकारी की सुरक्षा के लिए उचित उपाय किए जाते हैं। फिर भी इलेक्ट्रॉनिक स्टोरेज या ट्रांसमिशन का कोई भी तरीका पूरी तरह सुरक्षित नहीं होता।</p>
+
+<h2>बच्चों की गोपनीयता</h2>
+<p>Rokad Hisab केवल 18 वर्ष या उससे अधिक आयु के लोगों के लिए है। भारत के डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 के अनुसार 18 वर्ष से कम आयु का व्यक्ति बच्चा माना जाता है। हम जानबूझकर बच्चों का व्यक्तिगत डेटा एकत्र या प्रोसेस नहीं करते। यदि आपको लगता है कि किसी बच्चे ने ऐप में खाता बनाया है या व्यक्तिगत डेटा दर्ज किया है, तो कृपया <a href="mailto:rokadhisab@gmail.com">rokadhisab@gmail.com</a> पर हमें लिखें। हम वह डेटा 30 दिन के भीतर हटा देंगे।</p>
+
+<h2>इस गोपनीयता नीति में बदलाव</h2>
+<p>हम समय-समय पर इस गोपनीयता नीति को अपडेट कर सकते हैं। कोई भी बदलाव अपडेट की गई प्रभावी तिथि के साथ इसी पेज पर प्रकाशित किया जाएगा।</p>
+
+<h2>हमसे संपर्क करें</h2>
+<p>यदि इस गोपनीयता नीति के बारे में आपका कोई प्रश्न है, तो कृपया संपर्क करें:<br>डेवलपर: Patel Studios<br>ईमेल: <a href="mailto:rokadhisab@gmail.com">rokadhisab@gmail.com</a></p>
+
+<h2>शिकायत निवारण अधिकारी</h2>
+<p>आपके व्यक्तिगत डेटा को संभालने के तरीके के बारे में किसी भी शिकायत या प्रश्न के लिए संपर्क करें:<br>पदनाम: Grievance Officer / Data Protection Inquiries<br>संस्था: Patel Studios<br>ईमेल: <a href="mailto:rokadhisab@gmail.com">rokadhisab@gmail.com</a><br>समाधान की समय-सीमा: हम आपकी शिकायत मिलने के 90 दिन के भीतर उसका समाधान करेंगे।</p>
+
+<h2>भारतीय डेटा संरक्षण बोर्ड</h2>
+<p>यदि आपकी शिकायत 90 दिन के भीतर हल नहीं होती, या आप हमारे उत्तर से संतुष्ट नहीं हैं, तो आपको डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 के तहत भारतीय डेटा संरक्षण बोर्ड (Data Protection Board of India) में शिकायत करने का अधिकार है। कृपया पहले हमसे संपर्क करें, क्योंकि अधिनियम के अनुसार बोर्ड के पास जाने से पहले हमारी शिकायत प्रक्रिया का उपयोग करना अपेक्षित है।</p>
+
+<p><a href="index.html">Rokad Hisab पर वापस जाएँ</a></p>
+</section>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var btnEn = document.getElementById('btn-en');
+  var btnHi = document.getElementById('btn-hi');
+  function setLang(lang) {
+    root.classList.toggle('hi', lang === 'hi');
+    root.lang = lang;
+    btnEn.setAttribute('aria-pressed', lang === 'en' ? 'true' : 'false');
+    btnHi.setAttribute('aria-pressed', lang === 'hi' ? 'true' : 'false');
+  }
+  var param = new URLSearchParams(window.location.search).get('lang');
+  var initial = (param === 'hi' || param === 'en')
+    ? param
+    : ((navigator.language || '').toLowerCase().indexOf('hi') === 0 ? 'hi' : 'en');
+  setLang(initial);
+  btnEn.addEventListener('click', function () { setLang('en'); });
+  btnHi.addEventListener('click', function () { setLang('hi'); });
+})();
+</script>
 </body>
 </html>
