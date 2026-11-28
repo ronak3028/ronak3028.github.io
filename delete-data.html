@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Delete Your Account and Data - Rokad Hisab</title>
 <meta name="description" content="How to delete your Rokad Hisab account and the data linked to it. Rokad Hisab is made by Patel Studios.">
+<script>document.documentElement.classList.add('js');</script>
 <style>
 :root { color-scheme: light dark; }
 body { font-family: system-ui, sans-serif; margin: 0; padding: 24px; line-height: 1.6; max-width: 720px; margin-inline: auto; }
@@ -12,11 +13,24 @@ h1 { margin-bottom: 4px; }
 h2 { margin-top: 32px; }
 p.sub { margin-top: 0; opacity: 0.75; }
 a { color: inherit; }
+.switch { display: none; gap: 8px; margin-bottom: 16px; }
+.js .switch { display: flex; }
+.switch button { font: inherit; padding: 6px 18px; border: 1px solid currentColor; border-radius: 999px; background: transparent; color: inherit; cursor: pointer; }
+.switch button[aria-pressed="true"] { background: CanvasText; color: Canvas; }
+.js [data-l="hi"] { display: none; }
+.js.hi [data-l="en"] { display: none; }
+.js.hi [data-l="hi"] { display: block; }
 </style>
 </head>
 <body>
+<div class="switch" role="group" aria-label="Language">
+<button type="button" id="btn-en" aria-pressed="true">English</button>
+<button type="button" id="btn-hi" aria-pressed="false" lang="hi">हिंदी</button>
+</div>
+
+<section data-l="en" lang="en">
 <h1>Delete Your Rokad Hisab Account and Data</h1>
-<p class="sub">Rokad Hisab by Patel Studios. Last updated: 14 November 2026</p>
+<p class="sub">Rokad Hisab by Patel Studios. Last updated: 28 November 2026</p>
 
 <p>You can use Rokad Hisab without an account. If you chose to sign in with Google, the App created a Rokad Hisab account for you. This page explains how to delete that account and the data linked to it.</p>
 
@@ -55,5 +69,70 @@ a { color: inherit; }
 <p>If you have any questions about deleting your data, please contact:<br>Developer: Patel Studios<br>Email: <a href="mailto:rokadhisab@gmail.com">rokadhisab@gmail.com</a></p>
 
 <p><a href="privacy.html">Privacy Policy</a> &middot; <a href="index.html">Back to Rokad Hisab</a></p>
+</section>
+
+<section data-l="hi" lang="hi">
+<h1>अपना Rokad Hisab खाता और डेटा हटाएँ</h1>
+<p class="sub">Patel Studios का Rokad Hisab। अंतिम अपडेट: 28 नवंबर 2026</p>
+
+<p>आप Rokad Hisab का उपयोग बिना खाते के भी कर सकते हैं। यदि आपने Google से साइन इन किया था, तो ऐप ने आपके लिए एक Rokad Hisab खाता बनाया था। यह पेज बताता है कि उस खाते और उससे जुड़े डेटा को कैसे हटाएँ।</p>
+
+<h2>क्या हटाया जाता है</h2>
+<ul>
+<li><strong>आपका Rokad Hisab खाता:</strong> ऐप के लिए Firebase Authentication में रखा गया साइन-इन रिकॉर्ड, जिसमें आपके Google खाते का नाम, ईमेल पता और यूज़र ID होता है।</li>
+<li><strong>आपके Google Drive बैकअप:</strong> आपके Google Drive के निजी ऐप फ़ोल्डर में रखे Rokad Hisab के सभी बैकअप। यह तब होता है जब आप ऐप के अंदर अपना खाता हटाते हैं।</li>
+<li><strong>आपके फ़ोन पर बैकअप सेटिंग:</strong> ऑटोमैटिक बैकअप का शेड्यूल और सहेजा गया बैकअप पासफ़्रेज़।</li>
+</ul>
+
+<h2>विकल्प 1: ऐप में खाता हटाएँ</h2>
+<ol>
+<li>Rokad Hisab खोलें और <strong>More</strong>, फिर <strong>My Profile</strong> पर जाएँ।</li>
+<li><strong>Delete account</strong> पर टैप करें, फिर पुष्टि के लिए <strong>Delete</strong> पर टैप करें।</li>
+<li>वही Google खाता चुनें जिससे आपने साइन इन किया था, और पूछे जाने पर Google Drive की अनुमति दें। इससे ऐप आपके Drive से अपने बैकअप हटा सकता है।</li>
+<li>पुष्टि का संदेश आने तक प्रतीक्षा करें। आपका खाता और आपके Drive बैकअप अब हटा दिए गए हैं।</li>
+</ol>
+<p>खाता हटाने को वापस नहीं किया जा सकता। हटाए गए Drive बैकअप दोबारा नहीं मिल सकते।</p>
+
+<h2>विकल्प 2: ईमेल से हटाने का अनुरोध करें</h2>
+<p>यदि आप अब ऐप नहीं खोल सकते, तो <a href="mailto:rokadhisab@gmail.com?subject=Delete%20my%20Rokad%20Hisab%20account">rokadhisab@gmail.com</a> पर विषय <strong>Delete my Rokad Hisab account</strong> के साथ ईमेल भेजें। कृपया उसी Google ईमेल पते से लिखें जिससे आपने साइन अप किया था, ताकि हम उसे आपके खाते से मिला सकें।</p>
+<p>हम आपके अनुरोध के 30 दिन के भीतर आपका Rokad Hisab खाता हटा देंगे और ईमेल से पुष्टि करेंगे।</p>
+<p>हम आपका Google Drive नहीं देख या खोल सकते, इसलिए आपके Drive बैकअप आपके लिए नहीं हटा सकते। उन्हें खुद हटाने के लिए:</p>
+<ul>
+<li>वेब पर Google Drive खोलें, <strong>Settings</strong>, फिर <strong>Manage apps</strong> पर जाएँ, Rokad Hisab ढूँढें और <strong>Delete hidden app data</strong> चुनें।</li>
+<li>आपके Google खाते तक ऐप की पहुँच हटाने के लिए, अपनी Google खाता सेटिंग में <strong>Security</strong>, फिर <strong>Third-party apps and services</strong> खोलें, Rokad Hisab चुनें और पहुँच हटा दें।</li>
+</ul>
+
+<h2>आपके फ़ोन पर मौजूद डेटा</h2>
+<p>आपके हिसाब के रिकॉर्ड, जैसे खर्च, उधार की एंट्री, यात्राएँ और रिमाइंडर, केवल आपके फ़ोन पर रहते हैं। वे हमें कभी नहीं मिलते। खाता हटाने से वे नहीं मिटते, इसलिए आप ऐप को ऑफ़लाइन चलाना जारी रख सकते हैं। उन्हें भी मिटाने के लिए फ़ोन की सेटिंग में Apps, फिर Rokad Hisab, फिर Storage में ऐप का स्टोरेज साफ़ करें, या ऐप अनइंस्टॉल करें।</p>
+
+<h2>हम क्या रखते हैं</h2>
+<p>आपका खाता हटने के बाद हम आपका नाम, ईमेल पता या यूज़र ID नहीं रखते। Google कुछ समय के लिए सीमित तकनीकी लॉग रख सकता है, जैसा <a href="https://firebase.google.com/support/privacy">Firebase की गोपनीयता जानकारी</a> में बताया गया है।</p>
+
+<h2>हमसे संपर्क करें</h2>
+<p>अपना डेटा हटाने के बारे में कोई प्रश्न हो तो कृपया संपर्क करें:<br>डेवलपर: Patel Studios<br>ईमेल: <a href="mailto:rokadhisab@gmail.com">rokadhisab@gmail.com</a></p>
+
+<p><a href="privacy.html">गोपनीयता नीति</a> &middot; <a href="index.html">Rokad Hisab पर वापस जाएँ</a></p>
+</section>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var btnEn = document.getElementById('btn-en');
+  var btnHi = document.getElementById('btn-hi');
+  function setLang(lang) {
+    root.classList.toggle('hi', lang === 'hi');
+    root.lang = lang;
+    btnEn.setAttribute('aria-pressed', lang === 'en' ? 'true' : 'false');
+    btnHi.setAttribute('aria-pressed', lang === 'hi' ? 'true' : 'false');
+  }
+  var param = new URLSearchParams(window.location.search).get('lang');
+  var initial = (param === 'hi' || param === 'en')
+    ? param
+    : ((navigator.language || '').toLowerCase().indexOf('hi') === 0 ? 'hi' : 'en');
+  setLang(initial);
+  btnEn.addEventListener('click', function () { setLang('en'); });
+  btnHi.addEventListener('click', function () { setLang('hi'); });
+})();
+</script>
 </body>
 </html>
